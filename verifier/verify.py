@@ -213,3 +213,5 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
+# gate self-test: no behavioural change (proves the PR gate fires)
