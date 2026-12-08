@@ -61,7 +61,7 @@
    "why_open": "Every rung stays open forever to cheaper verified rewrites. Rung 19 stood in exactly this position — pins everywhere, far under its ceiling — before its zero-pin rewrite finished it at 256. Rung 20 is the same shape of problem one step up."
   }
  ],
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "proven_dead": [
   {
    "name": "Collision rollover (CPS Move 5 / Progressive Rollover)",
